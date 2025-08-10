@@ -1,0 +1,2134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TREASURE SHOP</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <script src="js/bootstrap.bundle.min.js"></script>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@600&display=swap" rel="stylesheet">
+    
+    <style>
+        body{
+            font-family: 'Oxanium', cursive;
+        }
+    </style>
+</head>
+<body>
+    <!--navber fixed-top-->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-light  ">
+        <div class="container">  
+            <a class="navbar-brand text-h1 text-dark" href="index.html">
+                <img src="P\wlogo.jpg" height="40" width="40">&nbsp;&nbsp;TREASURE SHOP
+            </a>
+            <button class="navbar-toggler bg-dark" type="button" data-bs-toggle="collapse" data-bs-target="#n1" aria-controls="n1" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="n1">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-dark active" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">ALBUMS</a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item text-dark h6  active" href="index_first.html">The First Step&nbsp;&nbsp;<i class="bi bi-gem"></i></a></li>
+                            <li><a class="dropdown-item text-dark h6" href="index_second.html">The Second Step&nbsp;&nbsp;<i class="bi bi-gem">&nbsp;&nbsp;</i><i class="bi bi-gem"></i></a></li>
+                            <li><a class="dropdown-item text-dark h6" href="index_gift.html">Special Gift&nbsp;&nbsp;<i class="bi bi-gift"></i></a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item text-dark h6" href="index_all.html">All Albums</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-dark " aria-current="page" href="index_book.html">PHOTOBOOK</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-dark" href="index_digi.html">DIGIPACK</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-dark" href="index_hot.html">HOT!</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-dark h5" href="#" data-bs-toggle="modal" data-bs-target="#S"><i class="bi bi-search"></i></a>
+                    </li>
+                </ul> 
+                <div class="modal fade" id="S" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                    <div class="modal-dialog">
+                        <div class="modal-content ">
+                            <div class="modal-header ">
+                                <h5 class="modal-title" id="exampleModalLabel">SEARCH</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                            <form class="d-flex m-3">
+                                <input class="form-control me-2" type="search" placeholder="..." aria-label="Search">
+                                <button class="btn btn-outline-success" type="submit"><i class="bi bi-search"></i></button>
+                            </form>
+                        </div>
+                    </div>
+                </div>           
+            </div> 
+        </div>
+    </nav><br>
+    <!--สั่งซื้อสำเร็จ--> 
+    <div class="modal fade" id="joy" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg ">
+            <div class="modal-content">
+                <div class="modal-header ">
+                    <h5 class="modal-title h2" id="exampleModalLabel">Check out</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div>
+                    <p class="text-center h7"><i class="bi bi-bag-check-fill"></i></p>
+                    <p class="text-center h3 pb-4">Thank you for your Order!</p>
+                </div>
+            </div>
+        </div>
+    </div>     
+    <!--ตะกร้า--> 
+    <div class="modal fade" id="cart" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg ">
+            <div class="modal-content">
+                <div class="modal-header ">
+                    <h5 class="modal-title h2" id="exampleModalLabel">Cart</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div>
+                    <p class="text-center h7"><i class="bi bi-basket-fill"></i></p>
+                    <p class="text-center h3 pb-4">your Order!</p>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-outline-success" type="submit"data-bs-toggle="modal" data-bs-dismiss="modal" data-bs-target="#joy">CheckOut</button>
+                </div>
+            </div>
+        </div>
+    </div><br>
+    <!--Product The First Step 
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="sticky-top nav-item">
+                
+            </li> <hr>
+        </ul>-->    
+    <nav class="navbar navbar-expand-lg navbar-dark bg-light sticky-top">
+        <div class="container-fluid "><a class="nav-link text-dark h3 " href="index_first.html">The First Step &nbsp;&nbsp;<i class="bi bi-gem"></i></a></div>
+    </nav>
+    <div class="container "><br><hr>
+       
+        <div class="row text-center g-3 ">
+            <div class="col-3 ">
+                <div class="border rounded-3 p-3 bg-dark">
+                    <a href="#" class="nav-link text-light" data-bs-toggle="modal" data-bs-target="#a">
+                        <img src="P/a.jpg" class="img-fluid">
+                        <p class="mt-3">TREASURE EFFECT</p>
+                        <p class="mt-3"> BLUE ver.</p>
+                    </a>
+                    <button class="btn btn-outline-light" type="submit" data-bs-toggle="modal" data-bs-target="#cart"><i class="bi bi-basket"></i></button>&nbsp;&nbsp;
+                    <button class="btn btn-outline-danger" type="submit" data-bs-toggle="modal" data-bs-target="#joy">Buy Now</button>
+                </div>
+            </div>
+            <div class="col-3">
+                <div class="border rounded-3 p-3  bg-dark">
+                    <a href="#" class="nav-link text-light" data-bs-toggle="modal" data-bs-target="#b">
+                        <img src="P/b.jpg" class="img-fluid">
+                        <p class="mt-3">TREASURE EFFECT</p>
+                        <p class="mt-3"> ORANGE ver. </p>
+                    </a>
+                    <button class="btn btn-outline-light" type="submit"  data-bs-toggle="modal" data-bs-target="#cart"><i class="bi bi-basket"></i></button>&nbsp;&nbsp;
+                    <button class="btn btn-outline-danger" type="submit" data-bs-toggle="modal" data-bs-target="#joy">Buy Now</button>
+                </div>
+            </div>
+            <div class="col-3">
+                <div class="border rounded-3 p-3  bg-dark">
+                    <a href="#" class="nav-link text-light" data-bs-toggle="modal" data-bs-target="#c">
+                    <img src="P/c.jpg" class="img-fluid">
+                    <p class="mt-3">TREASURE EFFECT</p>
+                    <p class="mt-3"> GREEN ver.  </p></a>
+                    <button class="btn btn-outline-light" type="submit"  data-bs-toggle="modal" data-bs-target="#cart"><i class="bi bi-basket"></i></button>&nbsp;&nbsp;
+                    <button class="btn btn-outline-danger" type="submit" data-bs-toggle="modal" data-bs-target="#joy">Buy Now</button>
+                </div>
+            </div>
+            <div class="col-3">
+                <div class="border rounded-3 p-3  bg-dark">
+                    <a href="#" class="nav-link text-light" data-bs-toggle="modal" data-bs-target="#t">
+                    <img src="P/t.jpg" class="img-fluid">
+                    <p class="mt-3">TREASURE EFFECT  </p>
+                    <p class="mt-3">   KIT ver. </p></a>
+                    <button class="btn btn-outline-light" type="submit"  data-bs-toggle="modal" data-bs-target="#cart"><i class="bi bi-basket"></i></button>&nbsp;&nbsp;
+                    <button class="btn btn-outline-danger" type="submit" data-bs-toggle="modal" data-bs-target="#joy">Buy Now</button>
+                </div>
+            </div>
+            <div class="col-3">
+                <div class="border rounded-3 p-3  bg-dark">
+                    <a href="#" class="nav-link text-light" data-bs-toggle="modal" data-bs-target="#d">
+                    <img src="P/d.jpg" class="img-fluid">
+                    <p class="mt-3">CHAPTER ONE  </p>
+                    <p class="mt-3"> WHITE ver. </p></a>
+                    <button class="btn btn-outline-light" type="submit"  data-bs-toggle="modal" data-bs-target="#cart"><i class="bi bi-basket"></i></button>&nbsp;&nbsp;
+                    <button class="btn btn-outline-danger" type="submit" data-bs-toggle="modal" data-bs-target="#joy">Buy Now</button>
+                </div>
+            </div>
+            
+            <div class="col-3">
+                <div class="border rounded-3 p-3  bg-dark">
+                    <a href="#" class="nav-link text-light" data-bs-toggle="modal" data-bs-target="#e">
+                    <img src="P/e.jpg" class="img-fluid">
+                    <p class="mt-3">CHAPTER ONE </p>
+                    <p class="mt-3">BKLACK ver. </p></a>
+                    <button class="btn btn-outline-light" type="submit"  data-bs-toggle="modal" data-bs-target="#cart"><i class="bi bi-basket"></i></button>&nbsp;&nbsp;
+                    <button class="btn btn-outline-danger" type="submit" data-bs-toggle="modal" data-bs-target="#joy">Buy Now</button>
+                </div>
+            </div>
+            <div class="col-3">
+                <div class="border rounded-3 p-3  bg-dark">
+                    <a href="#" class="nav-link text-light" data-bs-toggle="modal" data-bs-target="#f">
+                    <img src="P/f.jpg" class="img-fluid">
+                    <p class="mt-3">CHAPTER TWO </p>
+                    <p class="mt-3"> WHITE ver.</p></a>
+                    <button class="btn btn-outline-light" type="submit"  data-bs-toggle="modal" data-bs-target="#cart"><i class="bi bi-basket"></i></button>&nbsp;&nbsp;
+                    <button class="btn btn-outline-danger" type="submit" data-bs-toggle="modal" data-bs-target="#joy">Buy Now</button>
+                </div>
+            </div>
+            <div class="col-3">
+                <div class="border rounded-3 p-3 bg-dark">
+                    <a href="#" class="nav-link text-light" data-bs-toggle="modal" data-bs-target="#g">
+                    <img src="P/g.jpg" class="img-fluid">
+                    <p class="mt-3">CHAPTER TWO </p>
+                    <p class="mt-3"> BKLACK ver.</p></a>
+                    <button class="btn btn-outline-light" type="submit"  data-bs-toggle="modal" data-bs-target="#cart"><i class="bi bi-basket"></i></button>&nbsp;&nbsp;
+                    <button class="btn btn-outline-danger" type="submit" data-bs-toggle="modal" data-bs-target="#joy">Buy Now</button>
+                </div>
+            </div>
+            <div class="col-3">
+                <div class="border rounded-3 p-3  bg-dark">
+                    <a href="#" class="nav-link text-light" data-bs-toggle="modal" data-bs-target="#h">
+                    <img src="P/h.jpg" class="img-fluid">
+                    <p class="mt-3">CHAPTER THREE  </p>
+                    <p class="mt-3"> WHITE ver. </p></a>
+                    <button class="btn btn-outline-light" type="submit"  data-bs-toggle="modal" data-bs-target="#cart"><i class="bi bi-basket"></i></button>&nbsp;&nbsp;
+                    <button class="btn btn-outline-danger" type="submit" data-bs-toggle="modal" data-bs-target="#joy">Buy Now</button>
+                </div>
+            </div>
+            <div class="col-3">
+                <div class="border rounded-3 p-3  bg-dark">
+                    <a href="#" class="nav-link text-light" data-bs-toggle="modal" data-bs-target="#i">
+                    <img src="P/i.jpg" class="img-fluid">
+                    <p class="mt-3">CHAPTER THREE </p>
+                    <p class="mt-3"> BKLACK ver.</p></a>
+                    <button class="btn btn-outline-light" type="submit"  data-bs-toggle="modal" data-bs-target="#cart"><i class="bi bi-basket"></i></button>&nbsp;&nbsp;
+                    <button class="btn btn-outline-danger" type="submit" data-bs-toggle="modal" data-bs-target="#joy">Buy Now</button>
+                </div>
+            </div>
+            <div class="col-3">
+                <div class="border rounded-3 p-3  bg-dark">
+                    <a href="#" class="nav-link text-light" data-bs-toggle="modal" data-bs-target="#cc">
+                    <img src="P/c_8t.jpg" class="img-fluid">
+                    <p class="mt-3">TREASURE EFFECT </p>
+                    <p class="mt-3">SET THEAD ver.</p></a>
+                    <button class="btn btn-outline-light" type="submit"  data-bs-toggle="modal" data-bs-target="#cart"><i class="bi bi-basket"></i></button>&nbsp;&nbsp;
+                    <button class="btn btn-outline-danger" type="submit" data-bs-toggle="modal" data-bs-target="#joy">Buy Now</button>
+                </div>
+            </div>
+            <div class="col-3">
+                <div class="border rounded-3 p-3  bg-dark">
+                    <a href="#" class="nav-link text-light" data-bs-toggle="modal" data-bs-target="#ii">
+                    <img src="P/i_6.jpg" class="img-fluid">
+                    <p class="mt-3">THE FIRST STEP </p>
+                    <p class="mt-3">SET </p></a>
+                    <button class="btn btn-outline-light" type="submit"  data-bs-toggle="modal" data-bs-target="#cart"><i class="bi bi-basket"></i></button>&nbsp;&nbsp;
+                    <button class="btn btn-outline-danger" type="submit" data-bs-toggle="modal" data-bs-target="#joy">Buy Now</button>
+                </div>
+            </div>
+             <!--Product Detail-->
+            <div class="modal fade" id="a" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="mt-2">[THE FIRST STEP : TREASURE EFFECT]</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="container"> 
+                            <div id="A" class="carousel slide" data-bs-touch="false" data-bs-interval="false">
+                                <div class="carousel-indicators">
+                                    <button data-bs-target="#A" data-bs-slide-to="0" aria-label="Slide 1" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#A" data-bs-slide-to="1" aria-label="Slide 2" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#A" data-bs-slide-to="2" aria-label="Slide 3" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#A" data-bs-slide-to="3" aria-label="Slide 4" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#A" data-bs-slide-to="4" aria-label="Slide 5" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#A" data-bs-slide-to="5" aria-label="Slide 6" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#A" data-bs-slide-to="6" aria-label="Slide 7" class="active" aria-current="true"></button>
+                                </div>
+                                <div class="carousel-inner" >
+                                    <div class="carousel-item active">
+                                        <img src="P/a_1s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/a_2s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/a_3s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/a_4s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/a_5s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/a_6s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/a_7s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                </div>
+                                <button type="button" class="carousel-control-prev" data-bs-target="#A" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon"></span>
+                                </button>
+                                <button type="button" class="carousel-control-next" data-bs-target="#A" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon"></span>
+                                </button>
+                                <div class="container"><br>
+                                    <h6 class="text-center">BLUE ver.</h6>
+                                </div>
+                                <div class="modal-footer">
+                                    <button class="btn btn-outline-danger" type="submit"data-bs-toggle="modal" data-bs-dismiss="modal" data-bs-target="#joy">Buy Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal fade" id="b" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="mt-2">[THE FIRST STEP : TREASURE EFFECT]</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="container"> 
+                        <div id="B" class="carousel slide" data-bs-interval="false">
+                            <div class="carousel-indicators">
+                                <button data-bs-target="#B" data-bs-slide-to="0" aria-label="Slide 1" class="active" aria-current="true"></button>
+                                <button data-bs-target="#B" data-bs-slide-to="1" aria-label="Slide 2" class="active" aria-current="true"></button>
+                                <button data-bs-target="#B" data-bs-slide-to="2" aria-label="Slide 3" class="active" aria-current="true"></button>
+                                <button data-bs-target="#B" data-bs-slide-to="3" aria-label="Slide 4" class="active" aria-current="true"></button>
+                                <button data-bs-target="#B" data-bs-slide-to="4" aria-label="Slide 5" class="active" aria-current="true"></button>
+                                <button data-bs-target="#B" data-bs-slide-to="5" aria-label="Slide 6" class="active" aria-current="true"></button>
+                                <button data-bs-target="#B" data-bs-slide-to="6" aria-label="Slide 7" class="active" aria-current="true"></button>
+                            </div>
+                            <div class="carousel-inner" >
+                                <div class="carousel-item active">
+                                    <img src="P/b_1s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                </div>
+                                <div class="carousel-item ">
+                                    <img src="P/b_2s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                </div>
+                                <div class="carousel-item ">
+                                    <img src="P/b_3s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                </div>
+                                <div class="carousel-item ">
+                                    <img src="P/b_4s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                </div>
+                                <div class="carousel-item ">
+                                    <img src="P/b_5s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                </div>
+                                <div class="carousel-item ">
+                                    <img src="P/b_6s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                </div>
+                                <div class="carousel-item ">
+                                    <img src="P/b_7s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                </div>
+                            </div>
+                            <button type="button" class="carousel-control-prev" data-bs-target="#B" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon"></span>
+                            </button>
+                            <button type="button" class="carousel-control-next" data-bs-target="#B" data-bs-slide="next">
+                                <span class="carousel-control-next-icon"></span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="container"><br>
+                        <h6 class="text-center">ORANGE ver.</h6>
+                    </div>
+                    <div class="modal-footer">
+                        <button class="btn btn-outline-danger" type="submit"data-bs-toggle="modal" data-bs-dismiss="modal" data-bs-target="#joy">Buy Now</button>
+                    </div>
+                </div>
+                </div>
+            </div>
+
+            <div class="modal fade" id="c" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="mt-2">[THE FIRST STEP : TREASURE EFFECT]</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="container"> 
+                            <div id="C" class="carousel slide" data-bs-touch="false" data-bs-interval="false">
+                                <div class="carousel-indicators">
+                                    <button data-bs-target="#C" data-bs-slide-to="0" aria-label="Slide 1" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#C" data-bs-slide-to="1" aria-label="Slide 2" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#C" data-bs-slide-to="2" aria-label="Slide 3" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#C" data-bs-slide-to="3" aria-label="Slide 4" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#C" data-bs-slide-to="4" aria-label="Slide 5" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#C" data-bs-slide-to="5" aria-label="Slide 6" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#C" data-bs-slide-to="6" aria-label="Slide 7" class="active" aria-current="true"></button>
+                                </div>
+                                <div class="carousel-inner" >
+                                    <div class="carousel-item active">
+                                        <img src="P/c_1s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/c_2s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/c_3s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/c_4s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/c_5s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/c_6s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/c_7s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                </div>
+                                <button type="button" class="carousel-control-prev" data-bs-target="#C" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon"></span>
+                                </button>
+                                <button type="button" class="carousel-control-next" data-bs-target="#C" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon"></span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="container"><br>
+                            <h6 class="text-center">GREEN ver.</h6>
+                        </div>
+                        <div class="modal-footer">
+                            <button class="btn btn-outline-danger" type="submit"data-bs-toggle="modal" data-bs-dismiss="modal" data-bs-target="#joy">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal fade" id="t" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="mt-2">[THE FIRST STEP : TREASURE EFFECT]</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="container"> 
+                            <div id="T" class="carousel slide" data-bs-touch="false" data-bs-interval="false">
+                                <div class="carousel-indicators">
+                                    <button data-bs-target="#T" data-bs-slide-to="0" aria-label="Slide 1" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#T" data-bs-slide-to="1" aria-label="Slide 2" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#T" data-bs-slide-to="2" aria-label="Slide 3" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#T" data-bs-slide-to="3" aria-label="Slide 4" class="active" aria-current="true"></button>
+                                </div>
+                                <div class="carousel-inner" >
+                                    <div class="carousel-item active">
+                                        <img src="P/t_1s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/t_2s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/t_3s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/t_4s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                </div>
+                                <button type="button" class="carousel-control-prev" data-bs-target="#T" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon"></span>
+                                </button>
+                                <button type="button" class="carousel-control-next" data-bs-target="#T" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon"></span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="container"><br>
+                            <h6 class="text-center">KiT ALBUM</h6>
+                        </div>
+                        <div class="modal-footer">
+                            <button class="btn btn-outline-danger" type="submit"data-bs-toggle="modal" data-bs-dismiss="modal" data-bs-target="#joy">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal fade" id="d" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="mt-2"> [THE FIRST STEP : CHAPTER one]</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="container"> 
+                            <div id="D" class="carousel slide" data-bs-touch="false" data-bs-interval="false">
+                                <div class="carousel-indicators">
+                                    <button data-bs-target="#D" data-bs-slide-to="0" aria-label="Slide 1" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#D" data-bs-slide-to="1" aria-label="Slide 2" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#D" data-bs-slide-to="2" aria-label="Slide 3" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#D" data-bs-slide-to="3" aria-label="Slide 4" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#D" data-bs-slide-to="4" aria-label="Slide 5" class="active" aria-current="true"></button>
+                                </div>
+                                <div class="carousel-inner" >
+                                    <div class="carousel-item active">
+                                        <img src="P/d_1s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/d_2s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/d_3s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/d_4s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/d_5s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                </div>
+                                <button type="button" class="carousel-control-prev" data-bs-target="#D" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon"></span>
+                                </button>
+                                <button type="button" class="carousel-control-next" data-bs-target="#D" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon"></span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="container"><br>
+                            <h6 class="text-center">WHITE VER.</h6>
+                        </div>
+                        <div class="modal-footer">
+                            <button class="btn btn-outline-danger" type="submit"data-bs-toggle="modal" data-bs-dismiss="modal" data-bs-target="#joy">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal fade" id="e" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="mt-2"> [THE FIRST STEP : CHAPTER one]</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="container"> 
+                            <div id="E" class="carousel slide" data-bs-touch="false" data-bs-interval="false">
+                                <div class="carousel-indicators">
+                                    <button data-bs-target="#E" data-bs-slide-to="0" aria-label="Slide 1" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#E" data-bs-slide-to="1" aria-label="Slide 2" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#E" data-bs-slide-to="2" aria-label="Slide 3" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#E" data-bs-slide-to="3" aria-label="Slide 4" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#E" data-bs-slide-to="4" aria-label="Slide 5" class="active" aria-current="true"></button>
+                                </div>
+                                <div class="carousel-inner" >
+                                    <div class="carousel-item active">
+                                        <img src="P/e_1s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/e_2s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/e_3s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/e_4s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/e_5s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                </div>
+                                <button type="button" class="carousel-control-prev" data-bs-target="#E" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon"></span>
+                                </button>
+                                <button type="button" class="carousel-control-next" data-bs-target="#E" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon"></span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="container"><br>
+                            <h6 class="text-center">BLACK VER.</h6>
+                        </div>
+                        <div class="modal-footer">
+                            <button class="btn btn-outline-danger" type="submit"data-bs-toggle="modal" data-bs-dismiss="modal" data-bs-target="#joy">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal fade" id="f" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="mt-2">[THE FIRST STEP : CHAPTER one]</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="container"> 
+                            <div id="F" class="carousel slide" data-bs-touch="false" data-bs-interval="false">
+                                <div class="carousel-indicators">
+                                    <button data-bs-target="#L" data-bs-slide-to="0" aria-label="Slide 1" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#L" data-bs-slide-to="1" aria-label="Slide 2" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#L" data-bs-slide-to="2" aria-label="Slide 3" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#L" data-bs-slide-to="3" aria-label="Slide 4" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#L" data-bs-slide-to="4" aria-label="Slide 5" class="active" aria-current="true"></button>
+                                </div>
+                                <div class="carousel-inner" >
+                                    <div class="carousel-item active">
+                                        <img src="P/f_1s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/f_2s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/f_3s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/f_4s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/f_5s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                </div>
+                                <button type="button" class="carousel-control-prev" data-bs-target="#F" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon"></span>
+                                </button>
+                                <button type="button" class="carousel-control-next" data-bs-target="#F" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon"></span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="modal-footer">
+                            <div class="container"><br>
+                                <h6 class="text-center">WHITE VER.</h6>
+                            </div>
+                        </div>
+                        <div class="modal-footer">
+                            <button class="btn btn-outline-danger" type="submit"data-bs-toggle="modal" data-bs-dismiss="modal" data-bs-target="#joy">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal fade" id="g" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="mt-2"> [THE FIRST STEP : CHAPTER one]</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="container"> 
+                            <div id="G" class="carousel slide" data-bs-touch="false" data-bs-interval="false">
+                                <div class="carousel-indicators">
+                                    <button data-bs-target="#G" data-bs-slide-to="0" aria-label="Slide 1" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#G" data-bs-slide-to="1" aria-label="Slide 2" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#G" data-bs-slide-to="2" aria-label="Slide 3" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#G" data-bs-slide-to="3" aria-label="Slide 4" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#G" data-bs-slide-to="4" aria-label="Slide 5" class="active" aria-current="true"></button>
+                                </div>
+                                <div class="carousel-inner" >
+                                    <div class="carousel-item active">
+                                        <img src="P/f_1s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/f_2s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/f_3s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/f_4s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/f_5s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                </div>
+                                <button type="button" class="carousel-control-prev" data-bs-target="#G" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon"></span>
+                                </button>
+                                <button type="button" class="carousel-control-next" data-bs-target="#G" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon"></span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="container"><br>
+                            <h6 class="text-center">BLACK VER.</h6>
+                        </div>
+                        <div class="modal-footer">
+                            <button class="btn btn-outline-danger" type="submit"data-bs-toggle="modal" data-bs-dismiss="modal" data-bs-target="#joy">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal fade" id="h" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="mt-2"> [THE FIRST STEP : CHAPTER one]</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="container"> 
+                            <div id="H" class="carousel slide" data-bs-touch="false" data-bs-interval="false">
+                                <div class="carousel-indicators">
+                                    <button data-bs-target="#H" data-bs-slide-to="0" aria-label="Slide 1" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#H" data-bs-slide-to="1" aria-label="Slide 2" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#H" data-bs-slide-to="2" aria-label="Slide 3" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#H" data-bs-slide-to="3" aria-label="Slide 4" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#H" data-bs-slide-to="4" aria-label="Slide 5" class="active" aria-current="true"></button>
+                                </div>
+                                <div class="carousel-inner" >
+                                    <div class="carousel-item active">
+                                        <img src="P/h_1s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/h_2s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/h_3s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/h_4s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/h_5s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                </div>
+                                <button type="button" class="carousel-control-prev" data-bs-target="#H" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon"></span>
+                                </button>
+                                <button type="button" class="carousel-control-next" data-bs-target="#H" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon"></span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="modal-footer">
+                            <div class="container"><br>
+                                <h6 class="text-center">WHITE VER.</h6>
+                            </div>
+                        </div>
+                        <div class="modal-footer">
+                            <button class="btn btn-outline-danger" type="submit"data-bs-toggle="modal" data-bs-dismiss="modal" data-bs-target="#joy">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal fade" id="i" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="mt-2"> [THE FIRST STEP : CHAPTER one]</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="container"> 
+                            <div id="I" class="carousel slide" data-bs-touch="false" data-bs-interval="false">
+                                <div class="carousel-indicators">
+                                    <button data-bs-target="#I" data-bs-slide-to="0" aria-label="Slide 1" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#I" data-bs-slide-to="1" aria-label="Slide 2" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#I" data-bs-slide-to="2" aria-label="Slide 3" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#I" data-bs-slide-to="3" aria-label="Slide 4" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#I" data-bs-slide-to="4" aria-label="Slide 5" class="active" aria-current="true"></button>
+                                </div>
+                                <div class="carousel-inner" >
+                                    <div class="carousel-item active">
+                                        <img src="P/i_1s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/i_2s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/i_3s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/i_4s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/i_5s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                </div>
+                                <button type="button" class="carousel-control-prev" data-bs-target="#I" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon"></span>
+                                </button>
+                                <button type="button" class="carousel-control-next" data-bs-target="#I" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon"></span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="container"><br>
+                            <h6 class="text-center">BLACK VER.</h6>
+                        </div>
+                        <div class="modal-footer">
+                            <button class="btn btn-outline-danger" type="submit"data-bs-toggle="modal" data-bs-dismiss="modal" data-bs-target="#joy">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal fade" id="cc" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="mt-2"> [THE FIRST STEP : EFFECT]</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="container"> 
+                            <div id="CC" class="carousel slide" data-bs-touch="false" data-bs-interval="false">
+                                <div class="carousel-indicators">
+                                    <button data-bs-target="#CC" data-bs-slide-to="0" aria-label="Slide 1" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#CC" data-bs-slide-to="1" aria-label="Slide 2" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#CC" data-bs-slide-to="2" aria-label="Slide 3" class="active" aria-current="true"></button>
+                                </div>
+                                <div class="carousel-inner" >
+                                    <div class="carousel-item active">
+                                        <img src="P/a.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/b.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/c.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                </div>
+                                <button type="button" class="carousel-control-prev" data-bs-target="#CC" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon"></span>
+                                </button>
+                                <button type="button" class="carousel-control-next" data-bs-target="#CC" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon"></span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="container"><br>
+                            <h6 class="text-center">(BLUE ver./ ORANGE ver./GREEN ver.).</h6>
+                        </div>
+                        <div class="modal-footer">
+                            <button class="btn btn-outline-danger" type="submit"data-bs-toggle="modal" data-bs-dismiss="modal" data-bs-target="#joy">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal fade" id="ii" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="mt-2">[THE FIRST STEP]</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="container"> 
+                            <div id="II" class="carousel slide" data-bs-touch="false" data-bs-interval="false">
+                                <div class="carousel-indicators">
+                                    <button data-bs-target="#II" data-bs-slide-to="0" aria-label="Slide 1" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#II" data-bs-slide-to="1" aria-label="Slide 2" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#II" data-bs-slide-to="2" aria-label="Slide 3" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#II" data-bs-slide-to="3" aria-label="Slide 4" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#II" data-bs-slide-to="4" aria-label="Slide 5" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#II" data-bs-slide-to="5" aria-label="Slide 6" class="active" aria-current="true"></button>
+                                </div>
+                                <div class="carousel-inner" >
+                                    <div class="carousel-item active">
+                                        <img src="P/d.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/e.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/f.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/g.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/h.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/i.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                </div>
+                                <button type="button" class="carousel-control-prev" data-bs-target="#II" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon"></span>
+                                </button>
+                                <button type="button" class="carousel-control-next" data-bs-target="#II" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon"></span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="container"><br>
+                            <h6 class="text-center">(WHITE VER. / BLACK VER.)</h6>
+                            <h6>1st Single album [THE FIRST STEP : CHAPTER one]</h6>
+                            <h6>2nd Single album [THE FIRST STEP : CHAPTER TWO]</h6>
+                            <h6>3rd Single album [THE FIRST STEP : CHAPTER THREE]</h6>
+                        </div>
+                        <div class="modal-footer">
+                            <button class="btn btn-outline-danger" type="submit"data-bs-toggle="modal" data-bs-dismiss="modal" data-bs-target="#joy">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <!--Product The Second Step
+             <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item sticky-top">
+                <a class=" nav-link text-dark h3 " href="index_second.html">The Second Step &nbsp;&nbsp;<i class="bi bi-gem"></i> &nbsp;&nbsp;<i class="bi bi-gem"></i></a>
+            </li> <hr>
+        </ul>-->
+    </div>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-light sticky-top">
+        <div class="container-fluid "><a class=" nav-link text-dark h3 " href="index_second.html">The Second Step &nbsp;&nbsp;<i class="bi bi-gem"></i> &nbsp;&nbsp;<i class="bi bi-gem"></i></a></div>
+    </nav>
+    <div class="container "><hr>
+       
+        <div class="row text-center g-3 ">
+            <div class="col-3 ">
+                <div class="border rounded-3 p-3 bg-dark">
+                    <a href="#" class="nav-link text-light" data-bs-toggle="modal" data-bs-target="#j">
+                        <img src="P/j.jpg" class="img-fluid">
+                        <p class="mt-3">1st MINI ALBUM THE SECOND STEP</p>
+                        <p class="mt-3"> BLUE ver.</p>
+                    </a>
+                    <button class="btn btn-outline-light" type="submit"  data-bs-toggle="modal" data-bs-target="#cart"><i class="bi bi-basket"></i></button>&nbsp;&nbsp;
+                    <button class="btn btn-outline-danger" type="submit" data-bs-toggle="modal" data-bs-target="#joy">Buy Now</button>
+                </div>
+            </div>
+            <div class="col-3">
+                <div class="border rounded-3 p-3  bg-dark">
+                    <a href="#" class="nav-link text-light" data-bs-toggle="modal" data-bs-target="#k">
+                        <img src="P/k.jpg" class="img-fluid">
+                        <p class="mt-3">1st MINI ALBUM THE SECOND STEP</p>
+                        <p class="mt-3"> GREEN ver.</p>
+                    </a>
+                    <button class="btn btn-outline-light" type="submit"  data-bs-toggle="modal" data-bs-target="#cart"><i class="bi bi-basket"></i></button>&nbsp;&nbsp;
+                    <button class="btn btn-outline-danger" type="submit" data-bs-toggle="modal" data-bs-target="#joy">Buy Now</button>
+                </div>
+            </div>
+            <div class="col-3">
+                <div class="border rounded-3 p-3  bg-dark">
+                    <a href="#" class="nav-link text-light" data-bs-toggle="modal" data-bs-target="#o">
+                    <img src="P/o.jpg" class="img-fluid">
+                    <p class="mt-3"> 1st MINI ALBUM THE SECOND STEP</p>
+                    <p class="mt-3">KiT ALBUM </p></a>
+                    <button class="btn btn-outline-light" type="submit"  data-bs-toggle="modal" data-bs-target="#cart"><i class="bi bi-basket"></i></button>&nbsp;&nbsp;
+                    <button class="btn btn-outline-danger" type="submit" data-bs-toggle="modal" data-bs-target="#joy">Buy Now</button>
+                </div>
+            </div>
+            <div class="col-3">
+                <div class="border rounded-3 p-3  bg-dark">
+                    <a href="#" class="nav-link text-light" data-bs-toggle="modal" data-bs-target="#n">
+                    <img src="P/n.jpg" class="img-fluid">
+                    <p class="mt-3">1st MINI ALBUM THE SECOND STEP</p>
+                    <p class="mt-3">DIGIPACK ver.</p></a>
+                    <button class="btn btn-outline-light" type="submit"  data-bs-toggle="modal" data-bs-target="#cart"><i class="bi bi-basket"></i></button>&nbsp;&nbsp;
+                    <button class="btn btn-outline-danger" type="submit" data-bs-toggle="modal" data-bs-target="#joy">Buy Now</button>
+                </div>
+            </div>
+            <div class="col-3">
+                <div class="border rounded-3 p-3  bg-dark">
+                    <a href="#" class="nav-link text-light" data-bs-toggle="modal" data-bs-target="#l">
+                    <img src="P/l.jpg" class="img-fluid">
+                    <p class="mt-3">2nd MINI ALBUM THE SECOND STEP </p>
+                    <p class="mt-3"> LIGHT GREEN ver. </p></a>
+                    <button class="btn btn-outline-light" type="submit"  data-bs-toggle="modal" data-bs-target="#cart"><i class="bi bi-basket"></i></button>&nbsp;&nbsp;
+                    <button class="btn btn-outline-danger" type="submit" data-bs-toggle="modal" data-bs-target="#joy">Buy Now</button>
+                </div>
+            </div>
+            
+            <div class="col-3">
+                <div class="border rounded-3 p-3  bg-dark">
+                    <a href="#" class="nav-link text-light" data-bs-toggle="modal" data-bs-target="#m">
+                    <img src="P/m.jpg" class="img-fluid">
+                    <p class="mt-3">2nd MINI ALBUM [THE SECOND STEP </p>
+                    <p class="mt-3"> DEEP BLUE ver. </p></a>
+                    <button class="btn btn-outline-light" type="submit"  data-bs-toggle="modal" data-bs-target="#cart"><i class="bi bi-basket"></i></button>&nbsp;&nbsp;
+                    <button class="btn btn-outline-danger" type="submit" data-bs-toggle="modal" data-bs-target="#joy">Buy Now</button>
+                </div>
+            </div>
+            <div class="col-3">
+                <div class="border rounded-3 p-3  bg-dark">
+                    <a href="#" class="nav-link text-light" data-bs-toggle="modal" data-bs-target="#p">
+                    <img src="P/p.jpg" class="img-fluid">
+                    <p class="mt-3">2nd MINI ALBUM [THE SECOND STEP </p>
+                    <p class="mt-3">DIGIPACK ver.</p></a>
+                    <button class="btn btn-outline-light" type="submit"  data-bs-toggle="modal" data-bs-target="#cart"><i class="bi bi-basket"></i></button>&nbsp;&nbsp;
+                    <button class="btn btn-outline-danger" type="submit" data-bs-toggle="modal" data-bs-target="#joy">Buy Now</button>
+                </div>
+            </div>
+            <div class="col-3">
+                <div class="border rounded-3 p-3 bg-dark">
+                    <a href="#" class="nav-link text-light" data-bs-toggle="modal" data-bs-target="#q">
+                    <img src="P/q.jpg" class="img-fluid">
+                    <p class="mt-3">2nd MINI ALBUM [THE SECOND STEP </p>
+                    <p class="mt-3"> TAG ALBUM</p></a>
+                    <button class="btn btn-outline-light" type="submit"  data-bs-toggle="modal" data-bs-target="#cart"><i class="bi bi-basket"></i></button>&nbsp;&nbsp;
+                    <button class="btn btn-outline-danger" type="submit" data-bs-toggle="modal" data-bs-target="#joy">Buy Now</button>
+                </div>
+            </div>
+            
+           
+             <!--Product Detail-->
+            <div class="modal fade" id="j" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="mt-2">[THE SECOND STEP : CHAPTER ONE]</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="container"> 
+                            <div id="J" class="carousel slide" data-bs-touch="false" data-bs-interval="false">
+                                <div class="carousel-indicators">
+                                    <button data-bs-target="#A" data-bs-slide-to="0" aria-label="Slide 1" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#A" data-bs-slide-to="1" aria-label="Slide 2" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#A" data-bs-slide-to="2" aria-label="Slide 3" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#A" data-bs-slide-to="3" aria-label="Slide 4" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#A" data-bs-slide-to="4" aria-label="Slide 5" class="active" aria-current="true"></button>
+                                </div>
+                                <div class="carousel-inner" >
+                                    <div class="carousel-item active">
+                                        <img src="P/j_1s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/j_2s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/j_3s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/j_4s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/j_5s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                </div>
+                                <button type="button" class="carousel-control-prev" data-bs-target="#J" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon"></span>
+                                </button>
+                                <button type="button" class="carousel-control-next" data-bs-target="#J" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon"></span>
+                                </button>
+                                <div class="container"><br>
+                                    <h6 class="text-center">BLUE ver.</h6>
+                                </div>
+                                <div class="modal-footer">
+                                    <button class="btn btn-outline-danger" type="submit"data-bs-toggle="modal" data-bs-dismiss="modal" data-bs-target="#joy">Buy Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal fade" id="k" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="mt-2">[THE FIRST STEP : TREASURE EFFECT]</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="container"> 
+                        <div id="K" class="carousel slide" data-bs-interval="false">
+                            <div class="carousel-indicators">
+                                <button data-bs-target="#K" data-bs-slide-to="0" aria-label="Slide 1" class="active" aria-current="true"></button>
+                                <button data-bs-target="#K" data-bs-slide-to="1" aria-label="Slide 2" class="active" aria-current="true"></button>
+                                <button data-bs-target="#K" data-bs-slide-to="2" aria-label="Slide 3" class="active" aria-current="true"></button>
+                                <button data-bs-target="#K" data-bs-slide-to="3" aria-label="Slide 4" class="active" aria-current="true"></button>
+                                <button data-bs-target="#K" data-bs-slide-to="4" aria-label="Slide 5" class="active" aria-current="true"></button>
+                            </div>
+                            <div class="carousel-inner" >
+                                <div class="carousel-item active">
+                                    <img src="P/k_1s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                </div>
+                                <div class="carousel-item ">
+                                    <img src="P/k_2s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                </div>
+                                <div class="carousel-item ">
+                                    <img src="P/k_3s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                </div>
+                                <div class="carousel-item ">
+                                    <img src="P/k_4s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                </div>
+                                <div class="carousel-item ">
+                                    <img src="P/k_5s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                </div>
+                            </div>
+                            <button type="button" class="carousel-control-prev" data-bs-target="#K" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon"></span>
+                            </button>
+                            <button type="button" class="carousel-control-next" data-bs-target="#K" data-bs-slide="next">
+                                <span class="carousel-control-next-icon"></span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="container"><br>
+                        <h6 class="text-center">GREEN ver.</h6>
+                    </div>
+                    <div class="modal-footer">
+                        <button class="btn btn-outline-danger" type="submit"data-bs-toggle="modal" data-bs-dismiss="modal" data-bs-target="#joy">Buy Now</button>
+                    </div>
+                </div>
+                </div>
+            </div>
+
+            <div class="modal fade" id="o" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="mt-2">[THE SECOND STEP : CHAPTER TWO]</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="container"> 
+                            <div id="O" class="carousel slide" data-bs-touch="false" data-bs-interval="false">
+                                <div class="carousel-indicators">
+                                    <button data-bs-target="#O" data-bs-slide-to="0" aria-label="Slide 1" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#O" data-bs-slide-to="1" aria-label="Slide 2" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#O" data-bs-slide-to="2" aria-label="Slide 3" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#O" data-bs-slide-to="3" aria-label="Slide 4" class="active" aria-current="true"></button>
+                                </div>
+                                <div class="carousel-inner" >
+                                    <div class="carousel-item active">
+                                        <img src="P/o_1s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/o_2s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/o_3s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/o_4s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                </div>
+                                <button type="button" class="carousel-control-prev" data-bs-target="#O" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon"></span>
+                                </button>
+                                <button type="button" class="carousel-control-next" data-bs-target="#O" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon"></span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="container"><br>
+                            <h6 class="text-center">KiT ALBUM</h6>
+                        </div>
+                        <div class="modal-footer">
+                            <button class="btn btn-outline-danger" type="submit"data-bs-toggle="modal" data-bs-dismiss="modal" data-bs-target="#joy">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal fade" id="n" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="mt-2">[THE FIRST STEP : TREASURE EFFECT]</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="container"> 
+                            <div id="N" class="carousel slide" data-bs-touch="false" data-bs-interval="false">
+                                <div class="carousel-indicators">
+                                    <button data-bs-target="#N" data-bs-slide-to="0" aria-label="Slide 1" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#N" data-bs-slide-to="1" aria-label="Slide 2" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#N" data-bs-slide-to="2" aria-label="Slide 3" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#N" data-bs-slide-to="3" aria-label="Slide 4" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#N" data-bs-slide-to="4" aria-label="Slide 5" class="active" aria-current="true"></button>
+                                </div>
+                                <div class="carousel-inner" >
+                                    <div class="carousel-item active">
+                                        <img src="P/n_1s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/n_2s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/n_3s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/n_4s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                </div>
+                                <button type="button" class="carousel-control-prev" data-bs-target="#N" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon"></span>
+                                </button>
+                                <button type="button" class="carousel-control-next" data-bs-target="#N" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon"></span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="container"><br>
+                            <h6 class="text-center">DIGIPACK ver.</h6>
+                        </div>
+                        <div class="modal-footer">
+                            <button class="btn btn-outline-danger" type="submit"data-bs-toggle="modal" data-bs-dismiss="modal" data-bs-target="#joy">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal fade" id="l" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="mt-2"> [THE FIRST STEP : CHAPTER one]</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="container"> 
+                            <div id="L" class="carousel slide" data-bs-touch="false" data-bs-interval="false">
+                                <div class="carousel-indicators">
+                                    <button data-bs-target="#L" data-bs-slide-to="0" aria-label="Slide 1" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#L" data-bs-slide-to="1" aria-label="Slide 2" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#L" data-bs-slide-to="2" aria-label="Slide 3" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#L" data-bs-slide-to="3" aria-label="Slide 4" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#L" data-bs-slide-to="4" aria-label="Slide 5" class="active" aria-current="true"></button>
+                                </div>
+                                <div class="carousel-inner" >
+                                    <div class="carousel-item active">
+                                        <img src="P/l_1s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/l_2s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/l_3s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/l_4s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/l_5s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                </div>
+                                <button type="button" class="carousel-control-prev" data-bs-target="#L" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon"></span>
+                                </button>
+                                <button type="button" class="carousel-control-next" data-bs-target="#L" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon"></span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="container"><br>
+                            <h6 class="text-center">LIGHT GREEN ver.</h6>
+                        </div>
+                        <div class="modal-footer">
+                            <button class="btn btn-outline-danger" type="submit"data-bs-toggle="modal" data-bs-dismiss="modal" data-bs-target="#joy">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal fade" id="m" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="mt-2"> [THE FIRST STEP : CHAPTER one]</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="container"> 
+                            <div id="M" class="carousel slide" data-bs-touch="false" data-bs-interval="false">
+                                <div class="carousel-indicators">
+                                    <button data-bs-target="#M" data-bs-slide-to="0" aria-label="Slide 1" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#M" data-bs-slide-to="1" aria-label="Slide 2" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#M" data-bs-slide-to="2" aria-label="Slide 3" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#M" data-bs-slide-to="3" aria-label="Slide 4" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#M" data-bs-slide-to="4" aria-label="Slide 5" class="active" aria-current="true"></button>
+                                </div>
+                                <div class="carousel-inner" >
+                                    <div class="carousel-item active">
+                                        <img src="P/m_1s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/m_2s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/m_3s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/m_4s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/m_5s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                </div>
+                                <button type="button" class="carousel-control-prev" data-bs-target="#M" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon"></span>
+                                </button>
+                                <button type="button" class="carousel-control-next" data-bs-target="#M" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon"></span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="container"><br>
+                            <h6 class="text-center">DEEP BLUE ver.</h6>
+                        </div>
+                        <div class="modal-footer">
+                            <button class="btn btn-outline-danger" type="submit"data-bs-toggle="modal" data-bs-dismiss="modal" data-bs-target="#joy">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal fade" id="p" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="mt-2">[THE SECOND STEP : CHAPTER TWO]</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="container"> 
+                            <div id="P" class="carousel slide" data-bs-touch="false" data-bs-interval="false">
+                                <div class="carousel-indicators">
+                                    <button data-bs-target="#P" data-bs-slide-to="0" aria-label="Slide 1" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#P" data-bs-slide-to="1" aria-label="Slide 2" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#P" data-bs-slide-to="2" aria-label="Slide 3" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#P" data-bs-slide-to="3" aria-label="Slide 4" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#P" data-bs-slide-to="4" aria-label="Slide 5" class="active" aria-current="true"></button>
+                                </div>
+                                <div class="carousel-inner" >
+                                    <div class="carousel-item active">
+                                        <img src="P/p_1s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/p_2s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/p_3s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/p_4s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/p_5s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                </div>
+                                <button type="button" class="carousel-control-prev" data-bs-target="#P" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon"></span>
+                                </button>
+                                <button type="button" class="carousel-control-next" data-bs-target="#P" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon"></span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="modal-footer">
+                            <div class="container"><br>
+                                <h6 class="text-center">DIGIPACK ver.</h6>
+                            </div>
+                        </div>
+                        <div class="modal-footer">
+                            <button class="btn btn-outline-danger" type="submit"data-bs-toggle="modal" data-bs-dismiss="modal" data-bs-target="#joy">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal fade" id="q" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="mt-2"> [THE SECOND STEP : CHAPTER TWO]</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="container"> 
+                            <div id="Q" class="carousel slide" data-bs-touch="false" data-bs-interval="false">
+                                <div class="carousel-indicators">
+                                    <button data-bs-target="#Q" data-bs-slide-to="0" aria-label="Slide 1" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#Q" data-bs-slide-to="1" aria-label="Slide 2" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#Q" data-bs-slide-to="2" aria-label="Slide 3" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#Q" data-bs-slide-to="3" aria-label="Slide 4" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#Q" data-bs-slide-to="4" aria-label="Slide 5" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#Q" data-bs-slide-to="5" aria-label="Slide 6" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#Q" data-bs-slide-to="6" aria-label="Slide 7" class="active" aria-current="true"></button>
+                                </div>
+                                <div class="carousel-inner" >
+                                    <div class="carousel-item active">
+                                        <img src="P/q_1s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/q_2s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/q_3s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/q_4s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/q_5s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/q_6s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/q_7s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                </div>
+                                <button type="button" class="carousel-control-prev" data-bs-target="#Q" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon"></span>
+                                </button>
+                                <button type="button" class="carousel-control-next" data-bs-target="#Q" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon"></span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="container"><br>
+                            <h6 class="text-center">TAG ALBUM (RANDOM ver.)</h6>
+                        </div>
+                        <div class="modal-footer">
+                            <button class="btn btn-outline-danger" type="submit"data-bs-toggle="modal" data-bs-dismiss="modal" data-bs-target="#joy">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+        <!--Product gift-->
+        <div class="container"><hr>
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                    <a class="nav-link text-dark h3" href="index_gift.html">Special Gift &nbsp;&nbsp;<i class="bi bi-gift"></i></a>
+                </li> <hr>
+            </ul>
+            <div class="row text-center g-3 ">
+                <div class="col-3 ">
+                    <div class="border rounded-3 p-3 bg-dark">
+                        <a href="#" class="nav-link text-light" data-bs-toggle="modal" data-bs-target="#r">
+                            <img src="P/r.jpg" class="img-fluid">
+                            <p class="mt-3">OFFICIAL LIGHT STICK</p>
+                        </a>
+                        <button class="btn btn-outline-light" type="submit"  data-bs-toggle="modal" data-bs-target="#cart"><i class="bi bi-basket"></i></button>&nbsp;&nbsp;
+                        <button class="btn btn-outline-danger" type="submit" data-bs-toggle="modal" data-bs-target="#joy">Buy Now</button>
+                    </div>
+                </div>
+                <div class="col-3">
+                    <div class="border rounded-3 p-3  bg-dark">
+                        <a href="#" class="nav-link text-light" data-bs-toggle="modal" data-bs-target="#s1">
+                            <img src="P/s.jpg" class="img-fluid">
+                            <p class="mt-3">LIGHT STICK KEYRING </p>
+                        </a>
+                        <button class="btn btn-outline-light" type="submit"  data-bs-toggle="modal" data-bs-target="#cart"><i class="bi bi-basket"></i></button>&nbsp;&nbsp;
+                        <button class="btn btn-outline-danger" type="submit" data-bs-toggle="modal" data-bs-target="#joy">Buy Now</button>
+                    </div>
+                </div>
+                <div class="col-3">
+                    <div class="border rounded-3 p-3  bg-dark">
+                        <a href="#" class="nav-link text-light" data-bs-toggle="modal" data-bs-target="#x">
+                        <img src="P/x.jpg" class="img-fluid">
+                        <p class="mt-3"> 💎NEW💎</p>
+                    </a>
+                        <button class="btn btn-outline-light" type="submit"  data-bs-toggle="modal" data-bs-target="#cart"><i class="bi bi-basket"></i></button>&nbsp;&nbsp;
+                        <button class="btn btn-outline-danger" type="submit" data-bs-toggle="modal" data-bs-target="#joy">Buy Now</button>
+                    </div>
+                </div>
+                <div class="col-3">
+                    <div class="border rounded-3 p-3  bg-dark">
+                        <a href="#" class="nav-link text-light" data-bs-toggle="modal" data-bs-target="#x3">
+                        <img src="P/x_3.jpg" class="img-fluid">
+                        <p class="mt-3">TREASURE</p>
+                    </a>
+                        <button class="btn btn-outline-light" type="submit"  data-bs-toggle="modal" data-bs-target="#cart"><i class="bi bi-basket"></i></button>&nbsp;&nbsp;
+                        <button class="btn btn-outline-danger" type="submit" data-bs-toggle="modal" data-bs-target="#joy">Buy Now</button>
+                    </div>
+                </div>
+                 <!--Product Detail-->
+                <div class="modal fade" id="r" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                    <div class="modal-dialog">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h5 class="mt-2">OFFICIAL LIGHT STICK</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                            <div class="container"> 
+                                <div id="R" class="carousel slide" data-bs-touch="false" data-bs-interval="false">
+                                    <div class="carousel-indicators">
+                                        <button data-bs-target="#R" data-bs-slide-to="0" aria-label="Slide 1" class="active" aria-current="true"></button>
+                                        <button data-bs-target="#R" data-bs-slide-to="1" aria-label="Slide 2" class="active" aria-current="true"></button>
+                                        <button data-bs-target="#R" data-bs-slide-to="2" aria-label="Slide 3" class="active" aria-current="true"></button>
+                                        <button data-bs-target="#R" data-bs-slide-to="3" aria-label="Slide 4" class="active" aria-current="true"></button>
+                                    </div>
+                                    <div class="carousel-inner" >
+                                        <div class="carousel-item active">
+                                            <img src="P/r.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                        </div>
+                                        <div class="carousel-item ">
+                                            <img src="P/r_1s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                        </div>
+                                        <div class="carousel-item ">
+                                            <img src="P/r_2s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                        </div>
+                                        <div class="carousel-item ">
+                                            <img src="P/j_3s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                        </div>
+                                    </div>
+                                    <button type="button" class="carousel-control-prev" data-bs-target="#R" data-bs-slide="prev">
+                                        <span class="carousel-control-prev-icon"></span>
+                                    </button>
+                                    <button type="button" class="carousel-control-next" data-bs-target="#R" data-bs-slide="next">
+                                        <span class="carousel-control-next-icon"></span>
+                                    </button>
+                                    <div class="container"><br>
+                                        <h6 class="text-center">OFFICIAL LIGHT STICK</h6>
+                                    </div>
+                                    <div class="modal-footer">
+                                        <button class="btn btn-outline-danger" type="submit"data-bs-toggle="modal" data-bs-dismiss="modal" data-bs-target="#joy">Buy Now</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal fade" id="s1" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                    <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="mt-2">LIGHT STICK KEYRING RELEASE </h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="container"> 
+                            <div id="S1" class="carousel slide" data-bs-interval="false">
+                                <div class="carousel-indicators">
+                                    <button data-bs-target="#K" data-bs-slide-to="0" aria-label="Slide 1" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#K" data-bs-slide-to="1" aria-label="Slide 2" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#K" data-bs-slide-to="2" aria-label="Slide 3" class="active" aria-current="true"></button>
+                                </div>
+                                <div class="carousel-inner" >
+                                    <div class="carousel-item active">
+                                        <img src="P/s_1s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/s_2s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/s_3s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                </div>
+                                <button type="button" class="carousel-control-prev" data-bs-target="#S1" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon"></span>
+                                </button>
+                                <button type="button" class="carousel-control-next" data-bs-target="#S1" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon"></span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="container"><br>
+                            <h6 class="text-center">LIGHT STICK KEYRING RELEASE </h6>
+                        </div>
+                        <div class="modal-footer">
+                            <button class="btn btn-outline-danger" type="submit"data-bs-toggle="modal" data-bs-dismiss="modal" data-bs-target="#joy">Buy Now</button>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+    
+                <div class="modal fade" id="x" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                    <div class="modal-dialog">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h5 class="mt-2">LIGHT STICK KEYRING RELEASE</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                            <div class="container"> 
+                                <div id="X" class="carousel slide" data-bs-touch="false" data-bs-interval="false">
+                                    <div class="carousel-indicators">
+                                        <button data-bs-target="#X" data-bs-slide-to="0" aria-label="Slide 1" class="active" aria-current="true"></button>
+                                        <button data-bs-target="#X" data-bs-slide-to="1" aria-label="Slide 2" class="active" aria-current="true"></button>
+                                        <button data-bs-target="#X" data-bs-slide-to="2" aria-label="Slide 3" class="active" aria-current="true"></button>
+                                    </div>
+                                    <div class="carousel-inner" >
+                                        <div class="carousel-item active">
+                                            <img src="P/x_1.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                        </div>
+                                        <div class="carousel-item ">
+                                            <img src="P/x_3-1.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                        </div>
+                                        <div class="carousel-item ">
+                                            <img src="P/x_3-2.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                        </div>
+                                    </div>
+                                    <button type="button" class="carousel-control-prev" data-bs-target="#O" data-bs-slide="prev">
+                                        <span class="carousel-control-prev-icon"></span>
+                                    </button>
+                                    <button type="button" class="carousel-control-next" data-bs-target="#O" data-bs-slide="next">
+                                        <span class="carousel-control-next-icon"></span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="container"><br>
+                                <h6 class="text-center">LIGHT STICK KEYRING RELEASE</h6>
+                            </div>
+                            <div class="modal-footer">
+                                <button class="btn btn-outline-danger" type="submit"data-bs-toggle="modal" data-bs-dismiss="modal" data-bs-target="#joy">Buy Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+    
+                <div class="modal fade" id="x3" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                    <div class="modal-dialog">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h5 class="mt-2">TREASURE</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                            <div class="container"> 
+                                <div id="X3" class="carousel slide" data-bs-touch="false" data-bs-interval="false">
+                                    <div class="carousel-indicators">
+                                        <button data-bs-target="#X3" data-bs-slide-to="0" aria-label="Slide 1" class="active" aria-current="true"></button>
+                                        <button data-bs-target="#X3" data-bs-slide-to="1" aria-label="Slide 2" class="active" aria-current="true"></button>
+                                        <button data-bs-target="#X3" data-bs-slide-to="2" aria-label="Slide 3" class="active" aria-current="true"></button>
+                                    </div>
+                                    <div class="carousel-inner" >
+                                        <div class="carousel-item active">
+                                            <img src="P/x_3.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                        </div>
+                                        <div class="carousel-item ">
+                                            <img src="P/x_3.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                        </div>
+                                        <div class="carousel-item ">
+                                            <img src="P/x_3.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                        </div>
+                                    </div>
+                                    <button type="button" class="carousel-control-prev" data-bs-target="#N" data-bs-slide="prev">
+                                        <span class="carousel-control-prev-icon"></span>
+                                    </button>
+                                    <button type="button" class="carousel-control-next" data-bs-target="#N" data-bs-slide="next">
+                                        <span class="carousel-control-next-icon"></span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="modal-footer">
+                                <button class="btn btn-outline-danger" type="submit"data-bs-toggle="modal" data-bs-dismiss="modal" data-bs-target="#joy">Buy Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+            <!--Product PHOTOBOOK-->
+    <div class="container"><hr>
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+                <a class="nav-link text-dark h3" href="index_book.html">PHOTOBOOK</a>
+            </li> <hr>
+        </ul>
+        <div class="row text-center g-3 ">
+            <div class="col-3 ">
+                <div class="border rounded-3 p-3 bg-dark">
+                    <a href="#" class="nav-link text-light" data-bs-toggle="modal" data-bs-target="#u">
+                        <img src="P/u.jpg" class="img-fluid">
+                        <p class="mt-3">SUMMER CAMP</p>
+                    </a>
+                    <button class="btn btn-outline-light" type="submit"  data-bs-toggle="modal" data-bs-target="#cart"><i class="bi bi-basket"></i></button>&nbsp;&nbsp;
+                    <button class="btn btn-outline-danger" type="submit" data-bs-toggle="modal" data-bs-target="#joy">Buy Now</button>
+                </div>
+            </div>
+            <div class="col-3">
+                <div class="border rounded-3 p-3  bg-dark">
+                    <a href="#" class="nav-link text-light" data-bs-toggle="modal" data-bs-target="#v">
+                        <img src="P/v.jpg" class="img-fluid">
+                        <p class="mt-3">SUMMER CAMP </p>
+                    </a>
+                    <button class="btn btn-outline-light" type="submit"  data-bs-toggle="modal" data-bs-target="#cart"><i class="bi bi-basket"></i></button>&nbsp;&nbsp;
+                    <button class="btn btn-outline-danger" type="submit" data-bs-toggle="modal" data-bs-target="#joy">Buy Now</button>
+                </div>
+            </div>
+            <div class="col-3">
+                <div class="border rounded-3 p-3  bg-dark">
+                    <a href="#" class="nav-link text-light" data-bs-toggle="modal" data-bs-target="#w">
+                    <img src="P/w.jpg" class="img-fluid">
+                    <p class="mt-3">WELCOMING COLLECTION </p>
+                </a>
+                    <button class="btn btn-outline-light" type="submit"  data-bs-toggle="modal" data-bs-target="#cart"><i class="bi bi-basket"></i></button>&nbsp;&nbsp;
+                    <button class="btn btn-outline-danger" type="submit" data-bs-toggle="modal" data-bs-target="#joy">Buy Now</button>
+                </div>
+            </div>
+            <div class="col-3">
+                <div class="border rounded-3 p-3  bg-dark">
+                    <a href="#" class="nav-link text-light" data-bs-toggle="modal" data-bs-target="#y">
+                    <img src="P/y.jpg" class="img-fluid">
+                    <p class="mt-3">WELCOMING COLLECTION </p>
+                </a>
+                    <button class="btn btn-outline-light" type="submit"  data-bs-toggle="modal" data-bs-target="#cart"><i class="bi bi-basket"></i></button>&nbsp;&nbsp;
+                    <button class="btn btn-outline-danger" type="submit" data-bs-toggle="modal" data-bs-target="#joy">Buy Now</button>
+                </div>
+            </div>
+
+             <!--Product Detail-->
+            <div class="modal fade" id="u" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="mt-2">SUMMER CAMP</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="container"> 
+                            <div id="U" class="carousel slide" data-bs-touch="false" data-bs-interval="false">
+                                <div class="carousel-indicators">
+                                    <button data-bs-target="#U" data-bs-slide-to="0" aria-label="Slide 1" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#U" data-bs-slide-to="1" aria-label="Slide 2" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#U" data-bs-slide-to="2" aria-label="Slide 3" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#U" data-bs-slide-to="3" aria-label="Slide 4" class="active" aria-current="true"></button>
+                                </div>
+                                <div class="carousel-inner" >
+                                    <div class="carousel-item active">
+                                        <img src="P/u_1s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/u_4s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/u_2s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/u_3s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                </div>
+                                <button type="button" class="carousel-control-prev" data-bs-target="#U" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon"></span>
+                                </button>
+                                <button type="button" class="carousel-control-next" data-bs-target="#U" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon"></span>
+                                </button>
+                                <div class="modal-footer">
+                                    <button class="btn btn-outline-danger" type="submit"data-bs-toggle="modal" data-bs-dismiss="modal" data-bs-target="#joy">Buy Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal fade" id="v" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="mt-2">SUMMER CAMP</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="container"> 
+                        <div id="V" class="carousel slide" data-bs-interval="false">
+                            <div class="carousel-indicators">
+                                <button data-bs-target="#V" data-bs-slide-to="0" aria-label="Slide 1" class="active" aria-current="true"></button>
+                                <button data-bs-target="#V" data-bs-slide-to="1" aria-label="Slide 2" class="active" aria-current="true"></button>
+                                <button data-bs-target="#V" data-bs-slide-to="2" aria-label="Slide 3" class="active" aria-current="true"></button>
+                                <button data-bs-target="#V" data-bs-slide-to="3" aria-label="Slide 4" class="active" aria-current="true"></button>
+                                <button data-bs-target="#V" data-bs-slide-to="4" aria-label="Slide 5" class="active" aria-current="true"></button>
+                            </div>
+                            <div class="carousel-inner" >
+                                <div class="carousel-item active">
+                                    <img src="P/v_1s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                </div>
+                                <div class="carousel-item ">
+                                    <img src="P/v_2s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                </div>
+                                <div class="carousel-item ">
+                                    <img src="P/v_3s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                </div>
+                                <div class="carousel-item ">
+                                    <img src="P/v_4s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                </div>
+                                <div class="carousel-item ">
+                                    <img src="P/v_5s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                </div>
+                            </div>
+                            <button type="button" class="carousel-control-prev" data-bs-target="#V" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon"></span>
+                            </button>
+                            <button type="button" class="carousel-control-next" data-bs-target="#V" data-bs-slide="next">
+                                <span class="carousel-control-next-icon"></span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button class="btn btn-outline-danger" type="submit"data-bs-toggle="modal" data-bs-dismiss="modal" data-bs-target="#joy">Buy Now</button>
+                    </div>
+                </div>
+                </div>
+            </div>
+
+            <div class="modal fade" id="y" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="mt-2">SUMMER CAMP</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="container"> 
+                        <div id="Y" class="carousel slide" data-bs-interval="false">
+                            <div class="carousel-indicators">
+                                <button data-bs-target="#Y" data-bs-slide-to="0" aria-label="Slide 1" class="active" aria-current="true"></button>
+                                <button data-bs-target="#Y" data-bs-slide-to="1" aria-label="Slide 2" class="active" aria-current="true"></button>
+                                <button data-bs-target="#Y" data-bs-slide-to="2" aria-label="Slide 3" class="active" aria-current="true"></button>
+                                <button data-bs-target="#Y" data-bs-slide-to="3" aria-label="Slide 4" class="active" aria-current="true"></button>
+                                <button data-bs-target="#Y" data-bs-slide-to="4" aria-label="Slide 5" class="active" aria-current="true"></button>
+                            </div>
+                            <div class="carousel-inner" >
+                                <div class="carousel-item active">
+                                    <img src="P/y_1s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                </div>
+                                <div class="carousel-item ">
+                                    <img src="P/y_2s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                </div>
+                                <div class="carousel-item ">
+                                    <img src="P/y_3s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                </div>
+                                <div class="carousel-item ">
+                                    <img src="P/y_4s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                </div>
+                                <div class="carousel-item ">
+                                    <img src="P/y_5s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                </div>
+                            </div>
+                            <button type="button" class="carousel-control-prev" data-bs-target="#Y" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon"></span>
+                            </button>
+                            <button type="button" class="carousel-control-next" data-bs-target="#Y" data-bs-slide="next">
+                                <span class="carousel-control-next-icon"></span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button class="btn btn-outline-danger" type="submit"data-bs-toggle="modal" data-bs-dismiss="modal" data-bs-target="#joy">Buy Now</button>
+                    </div>
+                </div>
+                </div>
+            </div>
+
+            <div class="modal fade" id="w" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="mt-2"> WELCOMING COLLECTION</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="container"> 
+                            <div id="W" class="carousel slide" data-bs-touch="false" data-bs-interval="false">
+                                <div class="carousel-indicators">
+                                    <button data-bs-target="#W" data-bs-slide-to="0" aria-label="Slide 1" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#W" data-bs-slide-to="1" aria-label="Slide 2" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#W" data-bs-slide-to="2" aria-label="Slide 3" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#W" data-bs-slide-to="3" aria-label="Slide 6" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#W" data-bs-slide-to="4" aria-label="Slide 5" class="active" aria-current="true"></button>
+                                </div>
+                                <div class="carousel-inner" >
+                                    <div class="carousel-item active">
+                                        <img src="P/w_1s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/w_3s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/w_2s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/w_4s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/w_5s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                </div>
+                                <button type="button" class="carousel-control-prev" data-bs-target="#W" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon"></span>
+                                </button>
+                                <button type="button" class="carousel-control-next" data-bs-target="#W" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon"></span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="modal-footer">
+                            <button class="btn btn-outline-danger" type="submit"data-bs-toggle="modal" data-bs-dismiss="modal" data-bs-target="#joy">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <hr>
+        </div>
+    </div> 
+    <!--Product DIGIPACK-->
+    <div class="container">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+                <a class="nav-link text-dark h3" href="index_digi.html">DIGIPACK</a>
+            </li> <hr>
+        </ul>
+        <div class="row text-center g-3 ">
+            <div class="col-3">
+                <div class="border rounded-3 p-3  bg-dark">
+                    <a href="#" class="nav-link text-light" data-bs-toggle="modal" data-bs-target="#o">
+                    <img src="P/o.jpg" class="img-fluid">
+                    <p class="mt-3"> 1st MINI ALBUM THE SECOND STEP</p>
+                    <p class="mt-3">KiT ALBUM </p></a>
+                    <button class="btn btn-outline-light" type="submit"  data-bs-toggle="modal" data-bs-target="#cart"><i class="bi bi-basket"></i></button>&nbsp;&nbsp;
+                    <button class="btn btn-outline-danger" type="submit" data-bs-toggle="modal" data-bs-target="#joy">Buy Now</button>
+                </div>
+            </div>
+            <div class="col-3">
+                <div class="border rounded-3 p-3  bg-dark">
+                    <a href="#" class="nav-link text-light" data-bs-toggle="modal" data-bs-target="#n">
+                    <img src="P/n.jpg" class="img-fluid">
+                    <p class="mt-3">1st MINI ALBUM THE SECOND STEP</p>
+                    <p class="mt-3">DIGIPACK ver.</p></a>
+                    <button class="btn btn-outline-light" type="submit"  data-bs-toggle="modal" data-bs-target="#cart"><i class="bi bi-basket"></i></button>&nbsp;&nbsp;
+                    <button class="btn btn-outline-danger" type="submit" data-bs-toggle="modal" data-bs-target="#joy">Buy Now</button>
+                </div>
+            </div>
+            <div class="col-3">
+                <div class="border rounded-3 p-3  bg-dark">
+                    <a href="#" class="nav-link text-light" data-bs-toggle="modal" data-bs-target="#p">
+                    <img src="P/p.jpg" class="img-fluid">
+                    <p class="mt-3">2nd MINI ALBUM [THE SECOND STEP </p>
+                    <p class="mt-3">DIGIPACK ver.</p></a>
+                    <button class="btn btn-outline-light" type="submit"  data-bs-toggle="modal" data-bs-target="#cart"><i class="bi bi-basket"></i></button>&nbsp;&nbsp;
+                    <button class="btn btn-outline-danger" type="submit" data-bs-toggle="modal" data-bs-target="#joy">Buy Now</button>
+                </div>
+            </div>
+            <div class="col-3">
+                <div class="border rounded-3 p-3  bg-dark">
+                    <a href="#" class="nav-link text-light" data-bs-toggle="modal" data-bs-target="#t">
+                    <img src="P/t.jpg" class="img-fluid">
+                    <p class="mt-3">1st ALBUM  TREASURE EFFECT  </p>
+                    <p class="mt-3">   KIT ver. </p></a>
+                    <button class="btn btn-outline-light" type="submit"  data-bs-toggle="modal" data-bs-target="#cart"><i class="bi bi-basket"></i></button>&nbsp;&nbsp;
+                    <button class="btn btn-outline-danger" type="submit" data-bs-toggle="modal" data-bs-target="#joy">Buy Now</button>
+                </div>
+            </div>
+
+             <!--Product Detail-->
+            <div class="modal fade" id="o" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="mt-2">[THE SECOND STEP : CHAPTER TWO]</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="container"> 
+                            <div id="O" class="carousel slide" data-bs-touch="false" data-bs-interval="false">
+                                <div class="carousel-indicators">
+                                    <button data-bs-target="#O" data-bs-slide-to="0" aria-label="Slide 1" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#O" data-bs-slide-to="1" aria-label="Slide 2" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#O" data-bs-slide-to="2" aria-label="Slide 3" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#O" data-bs-slide-to="3" aria-label="Slide 4" class="active" aria-current="true"></button>
+                                </div>
+                                <div class="carousel-inner" >
+                                    <div class="carousel-item active">
+                                        <img src="P/o_1s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/o_2s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/o_3s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/o_4s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                </div>
+                                <button type="button" class="carousel-control-prev" data-bs-target="#O" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon"></span>
+                                </button>
+                                <button type="button" class="carousel-control-next" data-bs-target="#O" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon"></span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="container"><br>
+                            <h6 class="text-center">KiT ALBUM</h6>
+                        </div>
+                        <div class="modal-footer">
+                            <button class="btn btn-outline-danger" type="submit"data-bs-toggle="modal" data-bs-dismiss="modal" data-bs-target="#joy">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal fade" id="n" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="mt-2">[THE FIRST STEP : TREASURE EFFECT]</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="container"> 
+                            <div id="N" class="carousel slide" data-bs-touch="false" data-bs-interval="false">
+                                <div class="carousel-indicators">
+                                    <button data-bs-target="#N" data-bs-slide-to="0" aria-label="Slide 1" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#N" data-bs-slide-to="1" aria-label="Slide 2" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#N" data-bs-slide-to="2" aria-label="Slide 3" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#N" data-bs-slide-to="3" aria-label="Slide 4" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#N" data-bs-slide-to="4" aria-label="Slide 5" class="active" aria-current="true"></button>
+                                </div>
+                                <div class="carousel-inner" >
+                                    <div class="carousel-item active">
+                                        <img src="P/n_1s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/n_2s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/n_3s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/n_4s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                </div>
+                                <button type="button" class="carousel-control-prev" data-bs-target="#N" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon"></span>
+                                </button>
+                                <button type="button" class="carousel-control-next" data-bs-target="#N" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon"></span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="container"><br>
+                            <h6 class="text-center">DIGIPACK ver.</h6>
+                        </div>
+                        <div class="modal-footer">
+                            <button class="btn btn-outline-danger" type="submit"data-bs-toggle="modal" data-bs-dismiss="modal" data-bs-target="#joy">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal fade" id="p" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="mt-2">[THE SECOND STEP : CHAPTER TWO]</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="container"> 
+                            <div id="P" class="carousel slide" data-bs-touch="false" data-bs-interval="false">
+                                <div class="carousel-indicators">
+                                    <button data-bs-target="#P" data-bs-slide-to="0" aria-label="Slide 1" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#P" data-bs-slide-to="1" aria-label="Slide 2" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#P" data-bs-slide-to="2" aria-label="Slide 3" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#P" data-bs-slide-to="3" aria-label="Slide 4" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#P" data-bs-slide-to="4" aria-label="Slide 5" class="active" aria-current="true"></button>
+                                </div>
+                                <div class="carousel-inner" >
+                                    <div class="carousel-item active">
+                                        <img src="P/p_1s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/p_2s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/p_3s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/p_4s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/p_5s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                </div>
+                                <button type="button" class="carousel-control-prev" data-bs-target="#P" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon"></span>
+                                </button>
+                                <button type="button" class="carousel-control-next" data-bs-target="#P" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon"></span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="modal-footer">
+                            <div class="container"><br>
+                                <h6 class="text-center">DIGIPACK ver.</h6>
+                            </div>
+                        </div>
+                        <div class="modal-footer">
+                            <button class="btn btn-outline-danger" type="submit"data-bs-toggle="modal" data-bs-dismiss="modal" data-bs-target="#joy">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal fade" id="t" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="mt-2">[THE FIRST STEP : TREASURE EFFECT]</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="container"> 
+                            <div id="T" class="carousel slide" data-bs-touch="false" data-bs-interval="false">
+                                <div class="carousel-indicators">
+                                    <button data-bs-target="#T" data-bs-slide-to="0" aria-label="Slide 1" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#T" data-bs-slide-to="1" aria-label="Slide 2" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#T" data-bs-slide-to="2" aria-label="Slide 3" class="active" aria-current="true"></button>
+                                    <button data-bs-target="#T" data-bs-slide-to="3" aria-label="Slide 4" class="active" aria-current="true"></button>
+                                </div>
+                                <div class="carousel-inner" >
+                                    <div class="carousel-item active">
+                                        <img src="P/t_1s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/t_2s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/t_3s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                    <div class="carousel-item ">
+                                        <img src="P/t_4s.jpg" class="rounded mx-auto d-block w-100" height="430">
+                                    </div>
+                                </div>
+                                <button type="button" class="carousel-control-prev" data-bs-target="#T" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon"></span>
+                                </button>
+                                <button type="button" class="carousel-control-next" data-bs-target="#T" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon"></span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="container"><br>
+                            <h6 class="text-center">KiT ALBUM</h6>
+                        </div>
+                        <div class="modal-footer">
+                            <button class="btn btn-outline-danger" type="submit"data-bs-toggle="modal" data-bs-dismiss="modal" data-bs-target="#joy">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <hr>
+<!--แถบข้างล่าง--> 
+<footer class="bg-light" >
+    <div class="container mt-3 p-3 ">
+        <div class="row">
+            <div class="col">
+                <p class="h4">About us</p>
+                <p>YGSelect official distributor in Thailand </p>
+            </div>
+            <div class="col">
+                <p class="h4">Get to know us</p>
+                <p>
+                    <a href="https://www.ygselectth.com/en/store/about" class="nav-link text-dark">Store details</a>
+                    <a href="https://www.ygselectth.com/en/store/description" class="nav-link text-dark"> How to buy</a>
+                    <a href="https://www.ygselectth.com/en/login" class="nav-link text-dark"> Notify payment</a>
+                    <a href="https://www.ygselectth.com/en/store/customer-review" class="nav-link text-dark"> Check customer feedback</a>
+                    <a href="https://www.ygselectth.com/en/store/privacy-policy" class="nav-link text-dark">  Privacy policies</a>
+                </p>
+            </div>
+             <div class="col">
+                <p class="h4">Store address</p>
+                <p>YG SELECT TH</p>
+                <p>213 Lat Phrao 53 (Chokchai 4) Saphansong, Wang Thonglang, Bangkok Thailand 10310</p>
+                <p>0925992900</p>
+            </div>
+            <div class="col">
+                <p  class="h5"> Modify by : <a href="https://instagram.com/ost.yoj?igshid=ZDdkNTZiNTM=" class="link-dark"> Jutathip Ausa </a></p>
+            </div>
+        </div>
+    </div>
+</footer>
+<footer class="bg-dark text-light text-center">
+    <div class="row"> 
+        <div class="col">
+            <h>Copyright &copy; compter official 2023</h>
+        </div>
+    </div>
+</footer>
+</body>
+</html>
